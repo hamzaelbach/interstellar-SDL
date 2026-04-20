@@ -1,0 +1,3 @@
+[submodule "PuzzleSDL"]
+path = PuzzleSDL
+url = https://github.com/maram-crypto/PuzzleSDL.git
