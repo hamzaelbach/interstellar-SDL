@@ -1,0 +1,22 @@
+Assets requis dans ce dossier :
+
+SPRITES (PNG) :
+  joueur.png          - sprite sheet 4 lignes x 5 cols, 256x256 par frame
+  ennemi.png          - sprite sheet 4 lignes x 5 cols, 256x256 par frame
+  ennemi_l1.png       - sprite sheet 4 lignes x 5 cols, 256x256 par frame
+  coeur.png
+  piece.png           - sprite sheet 1 ligne x 5 cols, 256x256 par frame
+  obstacle_fixe.png
+  obstacle_mobile.png
+  obstacle2.png
+  platform_fixe.png
+  platform_mobile.png
+  platform_break.png
+  bg1.png             - background Level 1 (scrollable)
+  bg2.png             - background Level 2
+  trou_noir.png       - sprite sheet 1 ligne x 8 cols, 128x128 par frame
+  minimap_bg.png
+  mini_joueur.png
+  map_mask.png
+  cadeau.png          - sprite sheet 1 ligne x 4 cols, 256x256 par frame  [NOUVEAU]
+  font.ttf            - police TrueType
